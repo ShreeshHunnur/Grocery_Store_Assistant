@@ -1,0 +1,7 @@
+sentence-transformers==3.0.1
+numpy>=1.24,<3
+tqdm>=4.66
+faiss-cpu>=1.8.0
+requests>=2.31
+transformers>=4.43
+

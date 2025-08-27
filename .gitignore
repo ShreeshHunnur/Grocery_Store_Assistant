@@ -1,0 +1,64 @@
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.venv/
+.python-version
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build/packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Testing/coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Typing/linters
+.mypy_cache/
+.pytype/
+.ruff_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Local data (adjust as needed)
+# Keep the directory, ignore large/derived files
+/data/*.db
+/data/*.sqlite
+/data/*.sqlite3
+/data/**/*.db
+
+# RAG index artifacts (generated)
+/rag_index/
+
+# Environment files/secrets
+*.env
+.env.*
+
+# Misc
+*.tmp
+*.bak
+~$*
